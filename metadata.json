@@ -1,0 +1,6 @@
+{
+  "name": "Moody AI",
+  "description": "مساعد ذكاء اصطناعي شخصي ذكي وسريع من تطوير مودي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
